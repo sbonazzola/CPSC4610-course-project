@@ -1,0 +1,12 @@
+{
+  "normal_filter": {
+    "no_gaming": 0.8091872791519434,
+    "gamed": 0.5109540636042402,
+    "share_legit_in_test": 0.5109540636042402,
+    "max_cost_paid_when_gaming": 3.0531133177191805e-16
+  },
+  "lr21_reported": {
+    "no_gaming": 0.808,
+    "gamed": 0.512
+  }
+}
